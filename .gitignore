@@ -1,0 +1,96 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+
+venv/
+env/
+
+# Environment Variables
+
+.env
+
+# ChromaDB
+
+chroma_db/
+
+# Cache
+
+cache/
+
+# AI Output
+
+output/
+*.log
+
+
+# Repository Clones
+
+repositories/
+
+# VS Code
+
+.vscode/
+
+# PyCharm
+
+.idea/
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Python Packaging
+
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# Temporary Files
+
+*.tmp
+*.temp
+
+# SQLite
+
+*.sqlite3
+
+# Logs
+
+logs/
+*.log
+
+# Node Modules (if frontend exists)
+
+node_modules/
+
+# Test Cache
+
+.pytest_cache/
+
+# Mypy
+
+.mypy_cache/
+
+# Ruff
+
+.ruff_cache/
+
+# Coverage
+
+.coverage
+htmlcov/
+
+# Secrets
+
+*.pem
+*.key
+*.crt

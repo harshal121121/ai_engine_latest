@@ -1,0 +1,9 @@
+chromadb
+sentence-transformers
+transformers
+torch
+requests
+langchain
+langchain-community
+langchain-core
+GitPython
